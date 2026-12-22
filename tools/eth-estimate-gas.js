@@ -51,7 +51,7 @@ import { validateAddress, isValidHexString, ValidationError } from "../lib/valid
  * @param {string} args.from - Sender address (0x-prefixed, 40 hex characters).
  * @param {string} args.to - Recipient address (0x-prefixed, 40 hex characters).
  * @param {string} args.value - Amount to send in wei as hex string (e.g., "0xde0b6b3a7640000" for 1 ETH).
- * @param {string} [args.network="mainnet"] - Target Ethereum network (e.g., "mainnet", "sepolia", "holesky").
+ * @param {string} [args.network="mainnet"] - Target Ethereum network (e.g., "mainnet", "sepolia", "hoodi").
  * @returns {Promise<string>} Estimated gas units as a hexadecimal string (e.g., "0x5208" for 21000 gas).
  * @throws {ValidationError} If the "from" or "to" address format is invalid.
  * @throws {ValidationError} If the "value" is not a valid hex string starting with 0x.

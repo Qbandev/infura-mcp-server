@@ -38,7 +38,7 @@ import { validateAddress, isValidHexString, ValidationError } from "../lib/valid
  * @param {Object} args - The function arguments.
  * @param {string} args.to - Target contract address (0x-prefixed, 40 hex characters).
  * @param {string} args.data - ABI-encoded function call data (0x-prefixed hex string).
- * @param {string} [args.network="mainnet"] - Target Ethereum network (e.g., "mainnet", "sepolia", "holesky").
+ * @param {string} [args.network="mainnet"] - Target Ethereum network (e.g., "mainnet", "sepolia", "hoodi").
  * @returns {Promise<string>} ABI-encoded return value as a hexadecimal string.
  * @throws {ValidationError} If the "to" address format is invalid.
  * @throws {ValidationError} If the "data" is not a valid hex string starting with 0x.

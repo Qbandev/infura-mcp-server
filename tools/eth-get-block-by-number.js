@@ -44,7 +44,7 @@ import { validateBlockTag } from "../lib/validators.js";
  * @param {Object} args - The function arguments.
  * @param {string} args.blockNumber - Block identifier: hex number (e.g., "0x10d4f") or tag ("latest", "earliest", "pending", "safe", "finalized").
  * @param {boolean} args.fullTransactions - If true, returns full transaction objects; if false, returns only transaction hashes.
- * @param {string} [args.network="mainnet"] - Target Ethereum network (e.g., "mainnet", "sepolia", "holesky").
+ * @param {string} [args.network="mainnet"] - Target Ethereum network (e.g., "mainnet", "sepolia", "hoodi").
  * @returns {Promise<Object|null>} Block object with number, hash, parentHash, transactions, gasUsed, timestamp, etc. Returns null if block not found.
  * @throws {ValidationError} If blockNumber format is invalid or not a recognized tag.
  * @throws {McpError} If the Infura API is unavailable or returns an error.

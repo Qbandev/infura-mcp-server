@@ -56,7 +56,7 @@ import { validateAddress, validateBlockTag } from "../lib/validators.js";
  * @param {string} args.toBlock - Ending block: hex number or tag.
  * @param {string} [args.address] - Optional contract address to filter logs from (0x-prefixed, 40 hex chars).
  * @param {Array<string|null>} [args.topics=[]] - Array of 32-byte topic filters for indexed event parameters. Use null for wildcards.
- * @param {string} [args.network="mainnet"] - Target Ethereum network (e.g., "mainnet", "sepolia", "holesky").
+ * @param {string} [args.network="mainnet"] - Target Ethereum network (e.g., "mainnet", "sepolia", "hoodi").
  * @param {number} [args.limit=1000] - Maximum number of logs to return (1-10000). Use with offset for pagination.
  * @param {number} [args.offset=0] - Number of logs to skip for pagination.
  * @returns {Promise<Object>} Object containing logs array and pagination metadata.

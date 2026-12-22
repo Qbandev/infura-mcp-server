@@ -60,7 +60,7 @@ try {
 }
 
 // Validate description
-const descriptionKeywords = ['MCP', 'Model Context Protocol', 'Infura', 'Ethereum', '29', 'read-only', 'JSON-RPC', '30+'];
+const descriptionKeywords = ['MCP', 'Model Context Protocol', 'Infura', 'Ethereum', '29', 'read-only', 'JSON-RPC', '40+'];
 const hasAllKeywords = descriptionKeywords.every(keyword =>
   packageJson.description.includes(keyword)
 );

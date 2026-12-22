@@ -43,7 +43,7 @@ import { callInfura } from "../lib/infura-client.js";
  * Executes the net_version JSON-RPC call to retrieve the network ID.
  *
  * @param {Object} args - The function arguments.
- * @param {string} [args.network="mainnet"] - Target Ethereum network (e.g., "mainnet", "sepolia", "holesky").
+ * @param {string} [args.network="mainnet"] - Target Ethereum network (e.g., "mainnet", "sepolia", "hoodi").
  * @returns {Promise<string>} Network ID as a decimal string (e.g., "1" for mainnet, "11155111" for Sepolia).
  * @throws {McpError} If the Infura API is unavailable or returns an error.
  */
