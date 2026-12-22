@@ -1,6 +1,6 @@
 # Infura MCP Server API Reference
 
-Complete API reference for the Infura MCP Server, providing 29 tools across 7 categories for querying blockchain data from 37+ supported networks.
+Complete API reference for the Infura MCP Server, providing 29 tools across 7 categories for querying blockchain data from 43 supported networks.
 
 ## Table of Contents
 
@@ -1372,7 +1372,7 @@ If a `Retry-After` header is present in the response, the server respects that d
 
 ## Network Reference
 
-The Infura MCP Server supports 37 networks across 18 blockchain ecosystems. Each network can be specified using the `network` parameter in tool calls.
+The Infura MCP Server supports 43 networks across 21 blockchain ecosystems. Each network can be specified using the `network` parameter in tool calls.
 
 ### Ethereum
 
@@ -1380,8 +1380,9 @@ The Infura MCP Server supports 37 networks across 18 blockchain ecosystems. Each
 |------------|-------------|
 | `mainnet` | Ethereum Mainnet (production) |
 | `sepolia` | Ethereum Sepolia Testnet |
+| `hoodi` | Ethereum Hoodi Testnet |
 
-### Layer 2 Networks
+### Layer 2 & Rollup Networks
 
 | Network ID | Description |
 |------------|-------------|
@@ -1399,12 +1400,18 @@ The Infura MCP Server supports 37 networks across 18 blockchain ecosystems. Each
 | `zksync-sepolia` | zkSync Era Sepolia Testnet |
 | `scroll-mainnet` | Scroll Mainnet |
 | `scroll-sepolia` | Scroll Sepolia Testnet |
-| `blast-mainnet` | Blast Mainnet |
-| `blast-sepolia` | Blast Sepolia Testnet |
 | `mantle-mainnet` | Mantle Mainnet |
 | `mantle-sepolia` | Mantle Sepolia Testnet |
+| `opbnb-mainnet` | opBNB Mainnet |
+| `opbnb-testnet` | opBNB Testnet |
+| `unichain-mainnet` | Unichain Mainnet |
+| `unichain-sepolia` | Unichain Sepolia Testnet |
+| `hemi-mainnet` | Hemi Mainnet |
+| `hemi-testnet` | Hemi Testnet |
+| `megaeth-mainnet` | MegaETH Mainnet |
+| `megaeth-testnet` | MegaETH Testnet |
 
-### Alternative L1 Networks
+### Alternative L1 & App Chain Networks
 
 | Network ID | Description |
 |------------|-------------|
@@ -1413,22 +1420,17 @@ The Infura MCP Server supports 37 networks across 18 blockchain ecosystems. Each
 | `bsc-mainnet` | BNB Smart Chain Mainnet |
 | `bsc-testnet` | BNB Smart Chain Testnet |
 | `celo-mainnet` | Celo Mainnet |
-| `celo-alfajores` | Celo Alfajores Testnet |
-| `palm-mainnet` | Palm Mainnet |
-| `palm-testnet` | Palm Testnet |
-| `starknet-mainnet` | Starknet Mainnet |
-| `starknet-sepolia` | Starknet Sepolia Testnet |
-
-### Other Networks
-
-| Network ID | Description |
-|------------|-------------|
-| `opbnb-mainnet` | opBNB Mainnet |
-| `opbnb-testnet` | opBNB Testnet |
-| `swellchain-mainnet` | Swellchain Mainnet |
-| `swellchain-testnet` | Swellchain Testnet |
-| `unichain-mainnet` | Unichain Mainnet |
-| `unichain-sepolia` | Unichain Sepolia Testnet |
+| `celo-sepolia` | Celo Sepolia Testnet |
+| `arc-mainnet` | Arc Mainnet |
+| `arc-testnet` | Arc Testnet |
+| `hyperevm-mainnet` | HyperEVM Mainnet |
+| `hyperevm-testnet` | HyperEVM Testnet |
+| `monad-mainnet` | Monad Mainnet |
+| `monad-testnet` | Monad Testnet |
+| `robinhood-mainnet` | Robinhood Chain Mainnet |
+| `robinhood-testnet` | Robinhood Chain Testnet |
+| `sei-mainnet` | Sei Mainnet |
+| `sei-testnet` | Sei Testnet |
 
 ### Chain IDs Reference
 
@@ -1444,4 +1446,4 @@ The Infura MCP Server supports 37 networks across 18 blockchain ecosystems. Each
 | Avalanche C-Chain | 43114 | 0xa86a |
 | BNB Smart Chain | 56 | 0x38 |
 
-For the complete and up-to-date list of supported networks and their endpoints, see the [MetaMask Developer Documentation](https://docs.metamask.io/services/get-started/endpoints/).
+For the complete and up-to-date list of supported networks and their endpoints, see the [Infura Documentation](https://docs.infura.io/get-started/endpoints/).

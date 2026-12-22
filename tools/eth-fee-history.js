@@ -50,7 +50,7 @@ import { validateBlockTag, isValidHexQuantity, ValidationError } from "../lib/va
  * @param {string} args.blockCount - Number of blocks to analyze as hex (e.g., "0x4" for 4 blocks, max ~1024).
  * @param {string} args.newestBlock - Latest block to include: "latest", "pending", "safe", "finalized", or hex block number.
  * @param {Array<number>} args.rewardPercentiles - Array of percentile values (0-100) for priority fee sampling.
- * @param {string} [args.network="mainnet"] - Target Ethereum network (e.g., "mainnet", "sepolia", "holesky").
+ * @param {string} [args.network="mainnet"] - Target Ethereum network (e.g., "mainnet", "sepolia", "hoodi").
  * @returns {Promise<Object>} Object containing baseFeePerGas (array of hex values for each block + next block), gasUsedRatio (array of decimals), oldestBlock (hex), and reward (2D array of priority fees at each percentile per block).
  * @throws {ValidationError} If blockCount is not a valid hex quantity.
  * @throws {ValidationError} If newestBlock format is invalid.

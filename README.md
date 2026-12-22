@@ -1,6 +1,6 @@
 # Infura MCP Server
 
-A Model Context Protocol (MCP) server that connects AI assistants to 30+ blockchain networks through Infura's infrastructure. Query blocks, transactions, smart contracts, and accounts across Ethereum, Polygon, Arbitrum, Base, Avalanche, BNB Chain, and more using natural language.
+A Model Context Protocol (MCP) server that connects AI assistants to 43 blockchain networks through Infura's infrastructure. Query blocks, transactions, smart contracts, and accounts across Ethereum, Polygon, Arbitrum, Base, Avalanche, BNB Chain, and more using natural language.
 
 ## What is This?
 
@@ -16,7 +16,7 @@ This server implements the [Model Context Protocol](https://modelcontextprotocol
 
 **29 JSON-RPC Tools** - Complete blockchain query suite for accounts, blocks, transactions, smart contracts, logs, and network data. All tools include MCP annotations (`readOnlyHint`, `idempotentHint`, etc.) for AI-optimized behavior. Optional `response_format: "markdown"` parameter for human-readable output.
 
-**30+ Networks** - EVM-compatible chains including Ethereum mainnet/testnets, Layer 2 solutions (Arbitrum, Base, Optimism, Polygon, Linea, Scroll, ZKsync), and alternative L1s (Avalanche, BNB Chain, Celo, Starknet).
+**43 Networks** - EVM-compatible chains including Ethereum mainnet/testnets, Layer 2 solutions (Arbitrum, Base, Optimism, Polygon, Linea, Scroll, ZKsync, Hemi, MegaETH), and alternative L1s and app chains (Avalanche, BNB Chain, Celo, Arc, HyperEVM, Monad, Robinhood Chain, Sei).
 
 **Enterprise-Grade Security** - Configurable CORS, DNS rebinding protection, rate limiting, session management, input validation, and request/response size limits.
 
@@ -249,11 +249,11 @@ All tools include enhanced descriptions with Args, Returns, Examples, and Errors
 
 ## Supported Networks
 
-Access 30+ networks across 18 blockchain ecosystems. Set your target using `INFURA_NETWORK`.
+Access 43 networks across 21 blockchain ecosystems. Set your target using `INFURA_NETWORK`.
 
 | Category | Networks |
 |----------|----------|
-| **Ethereum** | `mainnet`, `sepolia`, `holesky` |
+| **Ethereum** | `mainnet`, `sepolia`, `hoodi` |
 | **Arbitrum** | `arbitrum-mainnet`, `arbitrum-sepolia` |
 | **Base** | `base-mainnet`, `base-sepolia` |
 | **Optimism** | `optimism-mainnet`, `optimism-sepolia` |
@@ -261,18 +261,21 @@ Access 30+ networks across 18 blockchain ecosystems. Set your target using `INFU
 | **Linea** | `linea-mainnet`, `linea-sepolia` |
 | **ZKsync** | `zksync-mainnet`, `zksync-sepolia` |
 | **Scroll** | `scroll-mainnet`, `scroll-sepolia` |
-| **Blast** | `blast-mainnet`, `blast-sepolia` |
 | **Mantle** | `mantle-mainnet`, `mantle-sepolia` |
+| **opBNB** | `opbnb-mainnet`, `opbnb-testnet` |
+| **Unichain** | `unichain-mainnet`, `unichain-sepolia` |
+| **Hemi** | `hemi-mainnet`, `hemi-testnet` |
+| **MegaETH** | `megaeth-mainnet`, `megaeth-testnet` |
 | **Avalanche** | `avalanche-mainnet`, `avalanche-fuji` |
 | **BNB Chain** | `bsc-mainnet`, `bsc-testnet` |
-| **opBNB** | `opbnb-mainnet`, `opbnb-testnet` |
-| **Celo** | `celo-mainnet`, `celo-alfajores` |
-| **Palm** | `palm-mainnet`, `palm-testnet` |
-| **Starknet** | `starknet-mainnet`, `starknet-sepolia` |
-| **Swellchain** | `swellchain-mainnet`, `swellchain-testnet` |
-| **Unichain** | `unichain-mainnet`, `unichain-sepolia` |
+| **Celo** | `celo-mainnet`, `celo-sepolia` |
+| **Arc** | `arc-mainnet`, `arc-testnet` |
+| **HyperEVM** | `hyperevm-mainnet`, `hyperevm-testnet` |
+| **Monad** | `monad-mainnet`, `monad-testnet` |
+| **Robinhood Chain** | `robinhood-mainnet`, `robinhood-testnet` |
+| **Sei** | `sei-mainnet`, `sei-testnet` |
 
-See [complete network documentation](https://docs.metamask.io/services/get-started/endpoints/).
+See [complete network documentation](https://docs.infura.io/get-started/endpoints/).
 
 ## Usage Examples
 
@@ -299,7 +302,7 @@ The AI automatically selects the appropriate tools and provides contextual insig
 ```
 +------------------+     +-------------------+     +------------------+
 |   AI Assistant   | <-> |  Infura MCP       | <-> |  Infura API      |
-| (Claude, Cursor) |     |  Server           |     |  (30+ networks)  |
+| (Claude, Cursor) |     |  Server           |     |  (43 networks)  |
 +------------------+     +-------------------+     +------------------+
                                |
                          +-----+-----+
@@ -428,7 +431,7 @@ npm run docker:compose:down  # Stop containers
 
 **CORS errors (HTTP mode)** - Add your origin to `CORS_ALLOWED_ORIGINS`
 
-For detailed API documentation, see [Infura docs](https://docs.metamask.io/services/). For bugs or feature requests, open a [GitHub issue](https://github.com/Qbandev/infura-mcp-server/issues).
+For detailed API documentation, see [Infura docs](https://docs.infura.io/). For bugs or feature requests, open a [GitHub issue](https://github.com/Qbandev/infura-mcp-server/issues).
 
 ## Contributing
 
