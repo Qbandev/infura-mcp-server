@@ -10,6 +10,13 @@
 - Bug fixes go here
 
 
+## [1.2.0](https://github.com/Qbandev/infura-mcp-server/compare/v1.1.0...v1.2.0) (2026-12-22)
+
+
+### Features
+
+* **networks:** sync supported Infura EVM endpoints with latest docs ([#164](https://github.com/Qbandev/infura-mcp-server/issues/164)) ([16b3f80](https://github.com/Qbandev/infura-mcp-server/commit/16b3f80b609cb7475234fdeedcacd6a64fd0d9ba))
+
 ## [1.1.0](https://github.com/Qbandev/infura-mcp-server/compare/v1.0.6...v1.1.0) (2026-02-05)
 
 
