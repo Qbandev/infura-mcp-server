@@ -141,13 +141,13 @@ Block references accept specific named tags or hex block numbers:
 
 ### Network Allowlist
 
-Networks are validated against an explicit allowlist of 37 supported networks. This prevents URL injection attacks by ensuring only known network identifiers can be used in API URLs.
+Networks are validated against an explicit allowlist of 43 supported networks. This prevents URL injection attacks by ensuring only known network identifiers can be used in API URLs.
 
 **Supported Networks:**
 
 | Category | Networks |
 |----------|----------|
-| Ethereum | `mainnet`, `sepolia` |
+| Ethereum | `mainnet`, `sepolia`, `hoodi` |
 | Arbitrum | `arbitrum-mainnet`, `arbitrum-sepolia` |
 | Optimism | `optimism-mainnet`, `optimism-sepolia` |
 | Polygon | `polygon-mainnet`, `polygon-amoy` |
@@ -155,16 +155,19 @@ Networks are validated against an explicit allowlist of 37 supported networks. T
 | Linea | `linea-mainnet`, `linea-sepolia` |
 | ZKsync | `zksync-mainnet`, `zksync-sepolia` |
 | Scroll | `scroll-mainnet`, `scroll-sepolia` |
-| Blast | `blast-mainnet`, `blast-sepolia` |
 | Mantle | `mantle-mainnet`, `mantle-sepolia` |
+| opBNB | `opbnb-mainnet`, `opbnb-testnet` |
+| Unichain | `unichain-mainnet`, `unichain-sepolia` |
+| Hemi | `hemi-mainnet`, `hemi-testnet` |
+| MegaETH | `megaeth-mainnet`, `megaeth-testnet` |
 | Avalanche | `avalanche-mainnet`, `avalanche-fuji` |
 | BNB Chain | `bsc-mainnet`, `bsc-testnet` |
-| Celo | `celo-mainnet`, `celo-alfajores` |
-| Palm | `palm-mainnet`, `palm-testnet` |
-| Starknet | `starknet-mainnet`, `starknet-sepolia` |
-| opBNB | `opbnb-mainnet`, `opbnb-testnet` |
-| Swellchain | `swellchain-mainnet`, `swellchain-testnet` |
-| Unichain | `unichain-mainnet`, `unichain-sepolia` |
+| Celo | `celo-mainnet`, `celo-sepolia` |
+| Arc | `arc-mainnet`, `arc-testnet` |
+| HyperEVM | `hyperevm-mainnet`, `hyperevm-testnet` |
+| Monad | `monad-mainnet`, `monad-testnet` |
+| Robinhood Chain | `robinhood-mainnet`, `robinhood-testnet` |
+| Sei | `sei-mainnet`, `sei-testnet` |
 
 Any network not in this list will be rejected with a clear error message.
 

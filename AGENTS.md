@@ -4,7 +4,7 @@ Guidance for AI agents (Claude, GPT, Cursor, etc.) using the Infura MCP Server t
 
 ## Overview
 
-This MCP server provides **29 read-only Ethereum JSON-RPC tools** that enable AI agents to query blockchain data across **37+ supported networks**. All operations are read-only and cannot modify blockchain state.
+This MCP server provides **29 read-only Ethereum JSON-RPC tools** that enable AI agents to query blockchain data across **43 supported networks**. All operations are read-only and cannot modify blockchain state.
 
 **What you can do:**
 - Query account balances, nonces, and contract bytecode
@@ -403,13 +403,14 @@ Always include the `network` parameter for clarity:
 }
 ```
 
-### Supported Networks (37 total)
+### Supported Networks (43 total)
 
 **Ethereum**
 - `mainnet` - Ethereum mainnet
 - `sepolia` - Ethereum testnet
+- `hoodi` - Ethereum Hoodi testnet
 
-**Layer 2 Networks**
+**Layer 2 & Rollups**
 - `arbitrum-mainnet`, `arbitrum-sepolia` - Arbitrum
 - `optimism-mainnet`, `optimism-sepolia` - Optimism
 - `base-mainnet`, `base-sepolia` - Base
@@ -417,20 +418,21 @@ Always include the `network` parameter for clarity:
 - `polygon-mainnet`, `polygon-amoy` - Polygon
 - `zksync-mainnet`, `zksync-sepolia` - zkSync Era
 - `scroll-mainnet`, `scroll-sepolia` - Scroll
-- `blast-mainnet`, `blast-sepolia` - Blast
 - `mantle-mainnet`, `mantle-sepolia` - Mantle
+- `opbnb-mainnet`, `opbnb-testnet` - opBNB
+- `unichain-mainnet`, `unichain-sepolia` - Unichain
+- `hemi-mainnet`, `hemi-testnet` - Hemi
+- `megaeth-mainnet`, `megaeth-testnet` - MegaETH
 
-**Alternative L1s**
+**Alternative L1 & App Chains**
 - `avalanche-mainnet`, `avalanche-fuji` - Avalanche C-Chain
 - `bsc-mainnet`, `bsc-testnet` - BNB Smart Chain
-- `celo-mainnet`, `celo-alfajores` - Celo
-- `palm-mainnet`, `palm-testnet` - Palm
-
-**Other Networks**
-- `starknet-mainnet`, `starknet-sepolia` - Starknet
-- `opbnb-mainnet`, `opbnb-testnet` - opBNB
-- `swellchain-mainnet`, `swellchain-testnet` - Swellchain
-- `unichain-mainnet`, `unichain-sepolia` - Unichain
+- `celo-mainnet`, `celo-sepolia` - Celo
+- `arc-mainnet`, `arc-testnet` - Arc
+- `hyperevm-mainnet`, `hyperevm-testnet` - HyperEVM
+- `monad-mainnet`, `monad-testnet` - Monad
+- `robinhood-mainnet`, `robinhood-testnet` - Robinhood Chain
+- `sei-mainnet`, `sei-testnet` - Sei
 
 ### Popular Network Use Cases
 

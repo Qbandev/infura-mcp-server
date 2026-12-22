@@ -35,7 +35,7 @@ The Infura MCP Server is a Model Context Protocol (MCP) server that provides 29 
 ### Key Statistics
 - **Language**: Node.js ES modules (type: "module")
 - **Tools**: 29 read-only Ethereum JSON-RPC methods
-- **Networks**: 30+ network endpoints across 18 blockchain ecosystems supported
+- **Networks**: 43 network endpoints across 21 blockchain ecosystems supported
 - **Transport**: SSE and stdio modes
 - **Version**: Published on npm as `infura-mcp-server`
 - **Security**: GPG signed commits, strict release access control
@@ -65,21 +65,25 @@ const PRIMARY_NETWORKS = {
 ```
 
 **Additional Infura Networks (available via INFURA_NETWORK env var):**
+- `hoodi` - Ethereum Hoodi testnet
 - `avalanche-mainnet` / `avalanche-fuji` - Avalanche C-Chain
-- `bsc-mainnet` / `bsc-testnet` - Binance Smart Chain  
-- `celo-mainnet` / `celo-alfajores` - Celo
+- `bsc-mainnet` / `bsc-testnet` - Binance Smart Chain
+- `celo-mainnet` / `celo-sepolia` - Celo
 - `linea-mainnet` / `linea-sepolia` - Linea
 - `mantle-mainnet` / `mantle-sepolia` - Mantle
-- `palm-mainnet` / `palm-testnet` - Palm
 - `scroll-mainnet` / `scroll-sepolia` - Scroll
-- `starknet-mainnet` / `starknet-sepolia` - Starknet
 - `zksync-mainnet` / `zksync-sepolia` - ZKsync Era
-- `blast-mainnet` / `blast-sepolia` - Blast
 - `opbnb-mainnet` / `opbnb-testnet` - opBNB
-- `swellchain-mainnet` / `swellchain-testnet` - Swellchain
 - `unichain-mainnet` / `unichain-sepolia` - Unichain
+- `hemi-mainnet` / `hemi-testnet` - Hemi
+- `megaeth-mainnet` / `megaeth-testnet` - MegaETH
+- `arc-mainnet` / `arc-testnet` - Arc
+- `hyperevm-mainnet` / `hyperevm-testnet` - HyperEVM
+- `monad-mainnet` / `monad-testnet` - Monad
+- `robinhood-mainnet` / `robinhood-testnet` - Robinhood Chain
+- `sei-mainnet` / `sei-testnet` - Sei
 
-**Reference**: [Complete Infura Endpoints List](mdc:https:/docs.metamask.io/services/get-started/endpoints)
+**Reference**: [Complete Infura Endpoints List](mdc:https:/docs.infura.io/get-started/endpoints)
 
 ### Environment Variables
 - `INFURA_API_KEY` - Required Infura API key

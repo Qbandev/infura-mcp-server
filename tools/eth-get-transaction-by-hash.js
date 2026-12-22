@@ -43,7 +43,7 @@ import { validateHash } from "../lib/validators.js";
  *
  * @param {Object} args - The function arguments.
  * @param {string} args.transactionHash - The 32-byte transaction hash (0x-prefixed, 64 hex characters).
- * @param {string} [args.network="mainnet"] - Target Ethereum network (e.g., "mainnet", "sepolia", "holesky").
+ * @param {string} [args.network="mainnet"] - Target Ethereum network (e.g., "mainnet", "sepolia", "hoodi").
  * @returns {Promise<Object|null>} Transaction object with hash, from, to, value, gas, gasPrice, input, nonce, blockHash, blockNumber, transactionIndex. Returns null if not found.
  * @throws {ValidationError} If transactionHash is not a valid 32-byte hex string.
  * @throws {McpError} If the Infura API is unavailable or returns an error.

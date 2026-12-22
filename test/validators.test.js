@@ -561,8 +561,8 @@ function runTestSuite() {
     assert.strictEqual(isValidNetwork('scroll-mainnet'), true);
   });
 
-  test(105, 'blast-mainnet is valid network', () => {
-    assert.strictEqual(isValidNetwork('blast-mainnet'), true);
+  test(105, 'blast-mainnet (deprecated) is invalid network', () => {
+    assert.strictEqual(isValidNetwork('blast-mainnet'), false);
   });
 
   test(106, 'mantle-mainnet is valid network', () => {
@@ -589,20 +589,20 @@ function runTestSuite() {
     assert.strictEqual(isValidNetwork('celo-mainnet'), true);
   });
 
-  test(112, 'palm-mainnet is valid network', () => {
-    assert.strictEqual(isValidNetwork('palm-mainnet'), true);
+  test(112, 'palm-mainnet (deprecated) is invalid network', () => {
+    assert.strictEqual(isValidNetwork('palm-mainnet'), false);
   });
 
-  test(113, 'starknet-mainnet is valid network', () => {
-    assert.strictEqual(isValidNetwork('starknet-mainnet'), true);
+  test(113, 'starknet-mainnet (non-EVM) is invalid network', () => {
+    assert.strictEqual(isValidNetwork('starknet-mainnet'), false);
   });
 
   test(114, 'opbnb-mainnet is valid network', () => {
     assert.strictEqual(isValidNetwork('opbnb-mainnet'), true);
   });
 
-  test(115, 'swellchain-mainnet is valid network', () => {
-    assert.strictEqual(isValidNetwork('swellchain-mainnet'), true);
+  test(115, 'swellchain-mainnet (deprecated) is invalid network', () => {
+    assert.strictEqual(isValidNetwork('swellchain-mainnet'), false);
   });
 
   test(116, 'unichain-mainnet is valid network', () => {
@@ -651,6 +651,46 @@ function runTestSuite() {
 
   test(127, 'Number type is invalid network', () => {
     assert.strictEqual(isValidNetwork(1), false);
+  });
+
+  const newlyAddedNetworks = [
+    'hoodi',
+    'celo-sepolia',
+    'arc-mainnet',
+    'arc-testnet',
+    'hemi-mainnet',
+    'hemi-testnet',
+    'hyperevm-mainnet',
+    'hyperevm-testnet',
+    'megaeth-mainnet',
+    'megaeth-testnet',
+    'monad-mainnet',
+    'monad-testnet',
+    'robinhood-mainnet',
+    'robinhood-testnet',
+    'sei-mainnet',
+    'sei-testnet',
+  ];
+
+  newlyAddedNetworks.forEach((network, index) => {
+    test(191 + index, network + ' is valid network', () => {
+      assert.strictEqual(isValidNetwork(network), true);
+    });
+  });
+
+  const removedNetworks = [
+    'blast-sepolia',
+    'celo-alfajores',
+    'palm-testnet',
+    'swellchain-testnet',
+    'starknet-sepolia',
+    'holesky',
+  ];
+
+  removedNetworks.forEach((network, index) => {
+    test(207 + index, network + ' is invalid network', () => {
+      assert.strictEqual(isValidNetwork(network), false);
+    });
   });
 
   test(128, 'All ALLOWED_NETWORKS are valid', () => {

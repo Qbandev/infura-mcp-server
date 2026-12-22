@@ -36,7 +36,7 @@ import { validateAddress, validateBlockTag } from "../lib/validators.js";
  * @param {Object} args - The function arguments.
  * @param {string} args.address - Ethereum address to query (0x-prefixed, 40 hex characters).
  * @param {string} args.tag - Block identifier: "latest", "earliest", "pending", "safe", "finalized", or hex block number.
- * @param {string} [args.network="mainnet"] - Target Ethereum network (e.g., "mainnet", "sepolia", "holesky").
+ * @param {string} [args.network="mainnet"] - Target Ethereum network (e.g., "mainnet", "sepolia", "hoodi").
  * @returns {Promise<string>} Balance in wei as a hexadecimal string (e.g., "0xde0b6b3a7640000").
  * @throws {ValidationError} If the address format is invalid (not 0x + 40 hex chars).
  * @throws {ValidationError} If the block tag format is not recognized.

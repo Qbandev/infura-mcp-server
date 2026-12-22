@@ -38,7 +38,7 @@ import { callInfura } from "../lib/infura-client.js";
  * Executes the eth_chainId JSON-RPC call to retrieve the network's chain ID.
  *
  * @param {Object} args - The function arguments.
- * @param {string} [args.network="mainnet"] - Target Ethereum network (e.g., "mainnet", "sepolia", "holesky").
+ * @param {string} [args.network="mainnet"] - Target Ethereum network (e.g., "mainnet", "sepolia", "hoodi").
  * @returns {Promise<string>} Chain ID as a hexadecimal string (e.g., "0x1" for mainnet, "0xaa36a7" for Sepolia).
  * @throws {McpError} If the Infura API is unavailable or returns an error.
  */
